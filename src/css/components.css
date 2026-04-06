@@ -1,0 +1,414 @@
+/* ============================= */
+/* HEADER */
+/* ============================= */
+
+.header{
+background:white;
+border-bottom:2px solid #c6a75c;
+padding:15px 0;
+}
+
+.container-header{
+max-width:1200px;
+margin:auto;
+padding:0 60px;
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+}
+
+/* ============================= */
+/* LOGO + NOME */
+/* ============================= */
+
+.logo-area{
+display:flex;
+align-items:center;
+gap:20px; /* espaço entre logo e nome */
+}
+
+.logo{
+width:60px;
+height:auto;
+}
+
+.logo-area h1{
+font-size:24px;
+color:#111;
+margin:0;
+letter-spacing:1px;
+
+/* espaço entre "Peniel" e o menu */
+margin-right:80px;
+}
+
+/* ============================= */
+/* MENU */
+/* ============================= */
+
+.menu{
+display:flex;
+align-items:center;
+gap:40px; /* espaço entre os links */
+}
+
+.menu a{
+text-decoration:none;
+color:#333;
+font-weight:600;
+font-size:16px;
+transition:0.3s;
+}
+
+.menu a:hover{
+color:#c6a75c;
+}
+
+/* ============================= */
+/* GALERIA DA IGREJA */
+/* ============================= */
+
+.galeria-igreja{
+max-width:1100px;
+margin:70px auto;
+padding:0 20px;
+text-align:center;
+}
+
+.galeria-descricao{
+color:#555;
+max-width:600px;
+margin:10px auto 30px auto;
+}
+
+.grid-galeria{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:18px;
+justify-items:center;
+}
+
+.grid-galeria img{
+width:100%;
+max-width:300px;
+height:200px;
+object-fit:cover;
+
+border:4px solid white;
+border-radius:8px;
+
+box-shadow:0 4px 12px rgba(0,0,0,0.12);
+
+transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.grid-galeria img:hover{
+transform:scale(1.05);
+box-shadow:0 8px 20px rgba(0,0,0,0.18);
+}/* ============================= */
+/* ESPAÇAMENTO DAS SEÇÕES */
+/* ============================= */
+
+.hero,
+.informacoes,
+.peniel,
+.cultos{
+max-width:1100px;
+margin:80px auto;
+padding:40px 30px;
+line-height:1.8;
+}
+
+/* ============================= */
+/* TITULOS DAS SEÇÕES */
+/* ============================= */
+
+.informacoes h2,
+.peniel h2,
+.cultos h2{
+font-size:28px;
+margin-bottom:25px;
+color:#111;
+position:relative;
+}
+
+/* linha decorativa */
+.informacoes h2::after,
+.peniel h2::after,
+.cultos h2::after{
+content:"";
+display:block;
+width:70px;
+height:3px;
+background:#c6a75c;
+margin-top:10px;
+}
+
+/* ============================= */
+/* PARÁGRAFOS */
+/* ============================= */
+
+.informacoes p,
+.peniel p,
+.cultos p{
+margin-bottom:18px;
+font-size:16px;
+color:#444;
+}
+
+/* ============================= */
+/* CITAÇÃO BÍBLICA */
+/* ============================= */
+
+.citacao{
+font-style:italic;
+font-size:18px;
+background:#faf7ef;
+border-left:4px solid #c6a75c;
+padding:15px 20px;
+margin:25px 0;
+}
+
+/* referência bíblica */
+.referencia{
+font-weight:600;
+color:#666;
+margin-top:-10px;
+}
+
+/* ============================= */
+/* CULTOS */
+/* ============================= */
+
+.cultos p{
+font-size:18px;
+padding:8px 0;
+}.hero{
+display:flex;
+flex-direction:column;
+align-items:center;
+text-align:center;
+}
+
+.hero-img{
+margin-top:40px;
+}.hero{
+display:flex;
+flex-direction:column;
+align-items:center;
+text-align:center;
+}
+
+.hero-img{
+margin-top:40px;
+}/* ============================= */
+/* HERO MODERNO */
+/* ============================= */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:60px;
+
+max-width:1200px;
+margin:80px auto;
+padding:40px 20px;
+}
+
+/* texto */
+
+.hero-texto{
+max-width:500px;
+}
+
+.hero-texto h1{
+font-size:42px;
+margin-bottom:20px;
+color:#111;
+}
+
+.hero-texto p{
+font-size:18px;
+line-height:1.7;
+margin-bottom:25px;
+color:#444;
+}
+
+/* botão */
+
+.botao-principal{
+display:inline-block;
+background:#c6a75c;
+color:white;
+padding:14px 28px;
+text-decoration:none;
+border-radius:6px;
+font-weight:600;
+transition:0.3s;
+}
+
+.botao-principal:hover{
+background:#b5964c;
+}
+
+/* imagem */
+
+.hero-img{
+width:500px;
+max-width:100%;
+border-radius:10px;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+} /* ============================= */
+/* MODAL DE IMAGEM */
+/* ============================= */
+
+.modal{
+display:none;
+position:fixed;
+z-index:999;
+left:0;
+top:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.9);
+align-items:center;
+justify-content:center;
+}
+
+.modal-conteudo{
+max-width:90%;
+max-height:90%;
+border-radius:8px;
+}
+
+.fechar{
+position:absolute;
+top:30px;
+right:40px;
+font-size:40px;
+color:white;
+cursor:pointer;
+}/* ============================= */
+/* SETAS DA GALERIA */
+/* ============================= */
+
+.seta{
+position:absolute;
+top:50%;
+font-size:50px;
+color:white;
+cursor:pointer;
+padding:10px;
+transform:translateY(-50%);
+user-select:none;
+}
+
+.esquerda{
+left:30px;
+}
+
+.direita{
+right:30px;
+}
+
+.seta:hover{
+color:#c6a75c;
+}
+/* ===== SEÇÃO ANCIÃES ===== */
+
+.lideranca {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+}
+
+.lideranca h2 {
+    margin-bottom: 35px;
+    font-size: 26px;
+    color: #333;
+}
+
+/* CONTAINER - 4 LADO A LADO */
+.lideres-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: nowrap; /* mantém tudo na mesma linha */
+}
+
+/* CARD */
+.lider {
+    width: 110px;
+    text-align: center;
+}
+
+/* FOTO PEQUENA E QUADRADA */
+.lider img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 8px; /* leve arredondado */
+    margin-bottom: 8px;
+}
+
+/* NOME */
+.lider p {
+    font-weight: 600;
+    font-size: 13px;
+    margin-bottom: 3px;
+    color: #222;
+}
+
+/* CARGO */
+.lider span {
+    font-size: 11px;
+    color: #666;
+}
+
+/* HOVER SUAVE (opcional, mas bonito) */
+.lider:hover {
+    transform: translateY(-3px);
+    transition: 0.2s ease;
+} .doutrina {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 40px 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    line-height: 1.8;
+}
+
+.doutrina h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    color: #2c3e50;
+}
+
+.doutrina p {
+    margin-bottom: 18px;
+    text-align: justify;
+    font-size: 16px;
+    color: #444;
+}
+
+.doutrina ol {
+    margin-top: 30px;
+    padding-left: 20px;
+}
+
+.doutrina li {
+    margin-bottom: 15px;
+    text-align: justify;
+    font-size: 16px;
+    color: #444;
+}
+
+/* Separação entre os dois títulos */
+.doutrina h2:nth-of-type(2) {
+    margin-top: 40px;
+}

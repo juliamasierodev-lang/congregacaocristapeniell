@@ -1,0 +1,81 @@
+/* =========================
+   RESPONSIVO TABLET
+========================= */
+@media (max-width: 1024px) {
+
+    .grid-galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* =========================
+   RESPONSIVO CELULAR
+========================= */
+@media (max-width: 768px) {
+
+    /* HEADER */
+    header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 15px;
+        text-align: center;
+    }
+
+    /* MENU (AQUI ESTÁ A MÁGICA) */
+    nav {
+        display: flex;
+        flex-direction: column !important;
+        align-items: center;
+        width: 100%;
+    }
+
+    nav a {
+        display: block;
+        width: 100%;
+        padding: 12px;
+        text-align: center;
+        margin: 0;
+        border-bottom: 1px solid #ddd;
+    }
+
+    /* LOGO */
+    .logo,
+    header h1 {
+        text-align: center;
+        font-size: 20px;
+    }
+
+    /* CONTEÚDO */
+    main,
+    section {
+        padding: 20px 15px;
+    }
+
+    /* GALERIA */
+    .grid-galeria {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+}/* =========================
+   CORREÇÃO SEGURA DO MENU MOBILE
+========================= */
+@media (max-width: 768px) {
+
+    header nav {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    header nav a {
+        display: block !important;
+        width: 100% !important;
+        text-align: center !important;
+        margin: 5px 0 !important;
+    }
+
+}
